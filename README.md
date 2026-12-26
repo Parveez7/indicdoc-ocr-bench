@@ -2,6 +2,8 @@
 
 Which free OCR engine should you use for Indian documents on a normal CPU, and does image clean-up help? This project tests Tesseract, EasyOCR and PaddleOCR on 176 synthetic English, Hindi and Kannada pages, and includes a web demo to compare them side by side.
 
+**[Try the live demo](https://indicdoc-ocr-bench.vercel.app)**. It shows the recorded results of all three engines and reads your own images with Tesseract, inside your browser.
+
 ![The demo: a tilted form read by an engine, with boxes on the image and the text and fields beside it](docs/images/demo.png)
 
 ## Key results
