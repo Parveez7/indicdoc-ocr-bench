@@ -1,0 +1,101 @@
+[
+ {
+  "engine": "tesseract",
+  "preprocessing": "full",
+  "image_id": "photo_tilt_form_000",
+  "condition": "tilt",
+  "level": 2,
+  "cer": 100.0,
+  "file": "tesseract_1_photo_tilt_form_000.jpg",
+  "ground_truth": "Event Registration Form\nPlease write clearly in capital or small letters\nFull Name: Bhavna Kulkarni\nDOB: 28/03/1976\nPhone: 20500 14281\nCity: Indore\nPIN Code: 452079\nI confirm that the details given above are correct.\nSignature of Applicant",
+  "predicted": ""
+ },
+ {
+  "engine": "tesseract",
+  "preprocessing": "full",
+  "image_id": "photo_low_light_mixed_indic_kn_007",
+  "condition": "low_light",
+  "level": 3,
+  "cer": 100.0,
+  "file": "tesseract_2_photo_low_light_mixed_indic_kn_007.jpg",
+  "ground_truth": "Important Information / ಮಹತ್ವದ ಮಾಹಿತಿ\nWater supply starts at 6 AM.\nನೀರು ಸರಬರಾಜು ಬೆಳಿಗ್ಗೆ ಆರು ಗಂಟೆಗೆ ಆರಂಭವಾಗುತ್ತದೆ.\nEveryone must stand in the queue.\nಎಲ್ಲರೂ ಸಾಲಿನಲ್ಲಿ ನಿಲ್ಲಬೇಕು.\nThe meeting starts at 3 PM.\nಸಭೆ ಮಧ್ಯಾಹ್ನ ಮೂರು ಗಂಟೆಗೆ ನಡೆಯಲಿದೆ.\nExam results will be out next week.\nಪರೀಕ್ಷೆಯ ಫಲಿತಾಂಶ ಮುಂದಿನ ವಾರ ಪ್ರಕಟವಾಗಲಿದೆ.\nಸಂಪರ್ಕ / Contact: 11182 97623\nಸ್ಥಳ / Place: Jaipur\nಕಚೇರಿ ಸಮಯ / Office Hours: 10:00 AM - 5:00 PM",
+  "predicted": ""
+ },
+ {
+  "engine": "tesseract",
+  "preprocessing": "full",
+  "image_id": "photo_blur_invoice_002",
+  "condition": "blur",
+  "level": 3,
+  "cer": 86.9,
+  "file": "tesseract_3_photo_blur_invoice_002.jpg",
+  "ground_truth": "Sahyadri Textiles TAX INVOICE\n84, Market Road, Kochi 682012\nGSTIN: 00MJZBD2946A1Z2\nInvoice No Invoice Date Bill To\nGST-2026/1779 06/04/2025 Manoj Acharya\nDescription Qty Rate Amount\nSteel Bracket 13 1,545.50 20,091.50\nExtension Board 20 972.00 19,440.00\nWall Paint 4L 18 1,832.00 32,976.00\nSwitch Panel 15 214.50 3,217.50\nCotton Fabric 18 1,877.00 33,786.00\nSubtotal 1,09,511.00\nCGST 9% 9,855.99\nSGST 9% 9,855.99\nTotal Tax 19,711.98\nTotal Payable Rs. 1,29,222.98\nThis is a computer generated sample. Not a valid tax document.",
+  "predicted": "Sehyadri Textiles TAXINTOXE\nTrae Samet.\nTalPeaie® Es 25s\nTikne S22 Eee eee se Sos 2 eh es decom"
+ },
+ {
+  "engine": "easyocr",
+  "preprocessing": "basic",
+  "image_id": "photo_blur_invoice_002",
+  "condition": "blur",
+  "level": 3,
+  "cer": 80.0,
+  "file": "easyocr_1_photo_blur_invoice_002.jpg",
+  "ground_truth": "Sahyadri Textiles TAX INVOICE\n84, Market Road, Kochi 682012\nGSTIN: 00MJZBD2946A1Z2\nInvoice No Invoice Date Bill To\nGST-2026/1779 06/04/2025 Manoj Acharya\nDescription Qty Rate Amount\nSteel Bracket 13 1,545.50 20,091.50\nExtension Board 20 972.00 19,440.00\nWall Paint 4L 18 1,832.00 32,976.00\nSwitch Panel 15 214.50 3,217.50\nCotton Fabric 18 1,877.00 33,786.00\nSubtotal 1,09,511.00\nCGST 9% 9,855.99\nSGST 9% 9,855.99\nTotal Tax 19,711.98\nTotal Payable Rs. 1,29,222.98\nThis is a computer generated sample. Not a valid tax document.",
+  "predicted": "Sahyaun Terle LUNTO\nplurnrr Rume&A\nBUEn3 A\nmmeID mAJkau\n67D6547 otanS MaaA\nMeamun 3a smnu\nStaba OE OLRA\nZeru Raat 9M DA4DJU\nMl2amH GU 3457N\nSwZaa E5 ITED\ncnnzan1 ASLMu ERM\nSum CREDM\nUrITT 284\nReir 2834\nJnaE 013\nnalazant 38146488\nHn 2a aL"
+ },
+ {
+  "engine": "easyocr",
+  "preprocessing": "basic",
+  "image_id": "photo_low_res_invoice_005",
+  "condition": "low_res",
+  "level": 3,
+  "cer": 9.2,
+  "file": "easyocr_2_photo_low_res_invoice_005.jpg",
+  "ground_truth": "Sahyadri Hardware TAX INVOICE\n84, Market Road, Jaipur 302096\nGSTIN: 00JPTZK6664H1Z7\nInvoice No: GST/2026/9781\nInvoice Date: 18-10-2026\nBill To: Imran Sharma\nDescription Qty Rate Amount\nDrill Bit Set 13 2,243.00 29,159.00\nSwitch Panel 3 1,573.50 4,720.50\nSteel Bracket 8 155.50 1,244.00\nSubtotal 35,123.50\nCGST 9% 3,161.11\nSGST 9% 3,161.11\nTotal Tax 6,322.22\nGrand Total Rs. 41,445.72\nThis is a computer generated sample. Not a valid tax document.",
+  "predicted": "Sahyadri Hardware TAX INVOICE\n84, Market Road, Jalpur 302096\nGSTIN: OOJPTZK666 AH1Z?\nInvoice No: GSTR026 9781\nInvoice Date: 18-10-2026\nBil To: Imran Sharma\nDescription Qty Rate Amount\nDrill Bit Sct 13 2,243.00 29.159.00\nSwitch Panel 1,573.50 4720.50\nSteel Bracket 155,50 1,24400\nSubtotal 35,12350\nCGST 906 3,161.11\nSGST gas 3.161.11\nTotal Tax 6,32222\nGrand Total Rs. 41,45.72\nThls Is 4 camputcr srncnted smple: Not a validtax document."
+ },
+ {
+  "engine": "easyocr",
+  "preprocessing": "basic",
+  "image_id": "photo_jpeg_mixed_indic_hi_012",
+  "condition": "jpeg",
+  "level": 2,
+  "cer": 8.9,
+  "file": "easyocr_3_photo_jpeg_mixed_indic_hi_012.jpg",
+  "ground_truth": "Water Supply / जल आपूर्ति\nNew members can apply now.\nनए सदस्य पंजीकरण के लिए आवेदन कर सकते हैं।\nKeep medicines away from children.\nदवाइयाँ बच्चों की पहुँच से दूर रखें।\nThe road is closed for repairs.\nमरम्मत कार्य के कारण मार्ग बंद है।\nPark vehicles only in the marked area.\nवाहन केवल निर्धारित स्थान पर खड़े करें।\nWater supply starts at 6 AM.\nपानी की आपूर्ति सुबह छह बजे से होगी।\nFill in the form and submit it.\nआवेदन पत्र भरकर जमा करें।\nस्थान / Place: Pune\nदिनांक / Date: 13-06-2025\nकार्यालय समय / Office Hours: 10:00 AM - 5:00 PM",
+  "predicted": "Water Supply जल आपूर्ति\nIlew members can apply now\nनए सदस्य पंजीकरण के लिए आवेदन कर सकते हैंl\nReep mediaines away from chilaren\nदवाइयाँ बच्चों की पहुँच से दूर रखें\nThe road is Cclosed for repairs\nमरम्मत कार्य के कारण मार्ग बंद है|\nParli vehicies onlyinithe married area\nवाहन केवल निर्धारित स्थान पर खड़़े करें\nIater supDly Starts at6 AIM\nपानी की आपूर्ति सुबह छह बजे से होगी|\nFill in the form and submit it\nआवेदन पत्र भरकर जमा करें|\nस्थान ! Place Pune\nदिनांक / Dateः 1 3 06-2025\nकार्यालय समय / Office Hours 1J:०J Ail l 5:00 P1]"
+ },
+ {
+  "engine": "paddleocr",
+  "preprocessing": "none",
+  "image_id": "photo_blur_invoice_002",
+  "condition": "blur",
+  "level": 3,
+  "cer": 53.3,
+  "file": "paddleocr_1_photo_blur_invoice_002.jpg",
+  "ground_truth": "Sahyadri Textiles TAX INVOICE\n84, Market Road, Kochi 682012\nGSTIN: 00MJZBD2946A1Z2\nInvoice No Invoice Date Bill To\nGST-2026/1779 06/04/2025 Manoj Acharya\nDescription Qty Rate Amount\nSteel Bracket 13 1,545.50 20,091.50\nExtension Board 20 972.00 19,440.00\nWall Paint 4L 18 1,832.00 32,976.00\nSwitch Panel 15 214.50 3,217.50\nCotton Fabric 18 1,877.00 33,786.00\nSubtotal 1,09,511.00\nCGST 9% 9,855.99\nSGST 9% 9,855.99\nTotal Tax 19,711.98\nTotal Payable Rs. 1,29,222.98\nThis is a computer generated sample. Not a valid tax document.",
+  "predicted": "Sahyadri Textiles TXINTOICE\nE4 Wartes Hat Koi G\nGSUN-0N3OAEA2\nIreN InvuireJete Billto\n6STD6U9 0475 Nanuj Aciarya\nDesuytion Q Halle Anont\nSrel Bradte B 154530 2ISD\nExensin Hend 1I 9210 1A0D\nMal Pnt4 8 1S21 32970\nSwich Paned 5 Z43D 3A3D\nCtomBalrir 18 1S700 370\nSumtal 1SU\nCEST9 9559\nSEST 9559\nTal hex 179\nDtallauahe K5.124222986"
+ },
+ {
+  "engine": "paddleocr",
+  "preprocessing": "none",
+  "image_id": "photo_low_res_mixed_indic_kn_011",
+  "condition": "low_res",
+  "level": 2,
+  "cer": 36.8,
+  "file": "paddleocr_2_photo_low_res_mixed_indic_kn_011.jpg",
+  "ground_truth": "Water Supply / ನೀರು ಸರಬರಾಜು\nHelp us keep this place clean.\nಸ್ವಚ್ಛತೆ ಕಾಪಾಡಲು ಸಹಕರಿಸಿ.\nNew members can apply now.\nಹೊಸ ಸದಸ್ಯರು ನೋಂದಣಿಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದು.\nWater supply starts at 6 AM.\nನೀರು ಸರಬರಾಜು ಬೆಳಿಗ್ಗೆ ಆರು ಗಂಟೆಗೆ ಆರಂಭವಾಗುತ್ತದೆ.\nPay the electricity bill on time.\nವಿದ್ಯುತ್ ಬಿಲ್ ಸಮಯಕ್ಕೆ ಪಾವತಿಸಿ.\nಕಚೇರಿ ಸಮಯ / Office Hours: 10:00 AM - 5:00 PM\nದಿನಾಂಕ / Date: 27-09-2025\nಸಂಪರ್ಕ / Contact: 42267 87798",
+  "predicted": "Water Supply I Keರು ಸರಬoಾಜು\nHelp us keep this plate tlean.\nಸಭೃತಿಕಾಪಾಡಲುಸಹಕಂಳ\nNew members can apply now.\nಹೊಸಿಸದಸ.ರು ನೋಂದಣಗಆಚಿ-ಸಲಿಸಬಹುದು\nWater supply starts at 6 AIM.\nuು ಸರauಾದ aಳಗ udು ಗioliri udoಭವಾಗುgt?\nPay the elertririty bill un tine.\nಎದೃತ್ವಲ್ಸಮಯಕ ಪಾವರಲ.\nEae ieut I offlee Haure! iur AM - E.uu Pim\nRAnot I Date! 27-uy-20z\nFJowEE I Tnnitart izzbT ETTo."
+ },
+ {
+  "engine": "paddleocr",
+  "preprocessing": "none",
+  "image_id": "photo_jpeg_mixed_indic_kn_013",
+  "condition": "jpeg",
+  "level": 3,
+  "cer": 30.9,
+  "file": "paddleocr_3_photo_jpeg_mixed_indic_kn_013.jpg",
+  "ground_truth": "Library / ಗ್ರಂಥಾಲಯ\nNew members can apply now.\nಹೊಸ ಸದಸ್ಯರು ನೋಂದಣಿಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದು.\nEveryone must stand in the queue.\nಎಲ್ಲರೂ ಸಾಲಿನಲ್ಲಿ ನಿಲ್ಲಬೇಕು.\nFill in the form and submit it.\nಅರ್ಜಿಯನ್ನು ಭರ್ತಿ ಮಾಡಿ ಸಲ್ಲಿಸಿ.\nKeep medicines away from children.\nಔಷಧಿಗಳನ್ನು ಮಕ್ಕಳಿಂದ ದೂರವಿಡಿ.\nಕಚೇರಿ ಸಮಯ / Office Hours: 10:00 AM - 5:00 PM\nಸ್ಥಳ / Place: Jaipur\nದಿನಾಂಕ / Date: 14/04/2026",
+  "predicted": "Library I ಗoಥಾಲd\nNewimembers can apply now.\nಹೊಸಸದಸೃರು ನೋಂದಣಿಗಿಅಜಿಸಲಿಸಬಹುದು.\nEveryonemust standin the queue.\nಎಲರೂಸಾಲಿನಲ್ಲಲೃಬೇಕು\nFill innthe form and sub'mit it.\nಅಜಿ೯ಯನಭತ್ಮಾಡಿಸಲಸ.\nKeep medicines away fromvehildran.\nಔಷಭಗಳನೃಮಕಳೆಂದಿದೂರಎಡ.\nಕ??eo ಸಮiot h officelHours to oo AaM-isyoo Piv\ny I Place Jaipur\nANsoT yiDate! I AnAl7n?g."
+ }
+]

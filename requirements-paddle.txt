@@ -1,0 +1,7 @@
+# Optional third engine. Install after requirements.txt.
+# PaddleOCR brings its own OpenCV package, so both are held at one version.
+paddleocr==3.8.0
+# paddlepaddle 3.3.1 crashes on CPU with oneDNN ("ConvertPirAttribute2RuntimeAttribute not support").
+paddlepaddle==3.2.2
+opencv-contrib-python==4.10.0.84
+opencv-python-headless==4.10.0.84

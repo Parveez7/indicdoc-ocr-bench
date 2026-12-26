@@ -1,0 +1,14 @@
+.venv
+node_modules
+public
+tests
+docs
+data/eval
+data/dev
+data/fonts
+results/ablation
+results/predictions
+results/failures
+results/charts
+requirements*.txt
+pyproject.toml

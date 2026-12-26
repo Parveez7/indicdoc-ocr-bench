@@ -1,0 +1,14 @@
+{
+  "name": "indicdoc-ocr-bench-static",
+  "private": true,
+  "description": "Builds the static demo (recorded results plus in-browser Tesseract) into public/",
+  "type": "module",
+  "scripts": { "build": "node scripts/build_static.mjs" },
+  "dependencies": {
+    "@tesseract.js-data/eng": "1.0.0",
+    "@tesseract.js-data/hin": "1.0.0",
+    "@tesseract.js-data/kan": "1.0.0",
+    "tesseract.js": "7.0.0",
+    "tesseract.js-core": "7.0.0"
+  }
+}
